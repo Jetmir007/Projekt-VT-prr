@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Projekt-VT-prr")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+129b95a056ae10bdebfc7b341874fc6dee4d22fc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f13c6f0587c7ad27a4a5e2f202e3424244b0ef6")]
 [assembly: System.Reflection.AssemblyProductAttribute("Projekt-VT-prr")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Projekt-VT-prr")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
